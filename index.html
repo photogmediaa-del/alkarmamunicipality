@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مديرية بلدية الكرمة</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@700;900&family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Cairo',sans-serif;
+  background:radial-gradient(ellipse 120% 80% at 50% 0%,#0b2d55 0%,#03101e 70%);
+  min-height:100vh;color:white;
+  display:flex;align-items:center;justify-content:center;
+}
+.box{text-align:center;padding:50px 40px;max-width:440px;}
+.seal{
+  width:100px;height:100px;
+  background:linear-gradient(145deg,#c8a84b,#edc95a);
+  border-radius:50%;margin:0 auto 22px;
+  display:flex;align-items:center;justify-content:center;font-size:48px;
+  box-shadow:0 0 60px rgba(200,168,75,.45);
+  animation:p 3s ease-in-out infinite;
+}
+@keyframes p{0%,100%{box-shadow:0 0 40px rgba(200,168,75,.3);}50%{box-shadow:0 0 90px rgba(200,168,75,.7);}}
+h1{font-family:'Tajawal',sans-serif;font-size:26px;font-weight:900;color:#edc95a;margin-bottom:6px;}
+h2{font-size:14px;color:rgba(255,255,255,.5);margin-bottom:30px;font-weight:400;}
+.btn{
+  display:inline-block;padding:14px 40px;
+  background:linear-gradient(135deg,#c8a84b,#edc95a);
+  border-radius:12px;color:#03101e;
+  font-family:'Tajawal',sans-serif;font-size:16px;font-weight:900;
+  text-decoration:none;transition:.3s;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(200,168,75,.4);}
+.note{margin-top:20px;font-size:11px;color:rgba(255,255,255,.2);}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="seal">🏛️</div>
+  <h1>مديرية بلدية الكرمة</h1>
+  <h2>محافظة الأنبار — الجمهورية العراقية</h2>
+  <a class="btn" href="admin.html">🔐 دخول لوحة الإدارة</a>
+  <p class="note">نظام محمي — للموظفين المخوّلين فقط</p>
+</div>
+</body>
+</html>
